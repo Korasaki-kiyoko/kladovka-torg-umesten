@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://8ri2kjbch6gt"]
+
+[ext_resource type="Script" uid="uid://bls4w7ary4iay" path="res://scripts/fair_button.gd" id="1_k3bev"]
+[ext_resource type="Script" uid="uid://g6344uh8vkll" path="res://scripts/correct_answer.gd" id="2_fbgqp"]
+[ext_resource type="Script" uid="uid://jp7mxwfogm8i" path="res://scripts/wrong_answer.gd" id="3_afqbo"]
+
+[node name="Control" type="Control" unique_id=1712812944]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LblWelcome" type="Label" parent="." unique_id=1383530480]
+layout_mode = 0
+offset_left = 409.0
+offset_top = 199.0
+offset_right = 774.0
+offset_bottom = 231.0
+theme_override_font_sizes/font_size = 23
+text = "Добро пожаловать на ярмарку!"
+
+[node name="LblGoal" type="Label" parent="." unique_id=1634785633]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 582.0
+offset_right = 287.0
+offset_bottom = 605.0
+text = "Ваша цель: продать кроссовки"
+
+[node name="DialogText" type="Label" parent="." unique_id=1042190368]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="StatsLabel" type="Label" parent="." unique_id=1207249957]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 66.0
+offset_right = 455.0
+offset_bottom = 89.0
+text = "Выносливость: 100 | Рассудок: 100 | Репутация: 0"
+
+[node name="FairButton" type="Button" parent="." unique_id=387869322]
+layout_mode = 0
+offset_left = 548.0
+offset_top = 376.0
+offset_right = 625.0
+offset_bottom = 407.0
+text = "Продать"
+script = ExtResource("1_k3bev")
+
+[node name="AnswerBtn" type="Button" parent="." unique_id=842944695]
+visible = false
+layout_mode = 0
+offset_left = 484.0
+offset_top = 411.0
+offset_right = 668.0
+offset_bottom = 442.0
+text = "Я вырос за 3 месяца..."
+script = ExtResource("2_fbgqp")
+
+[node name="WrongBtn" type="Button" parent="." unique_id=656222698]
+visible = false
+layout_mode = 0
+offset_left = 482.0
+offset_top = 346.0
+offset_right = 668.0
+offset_bottom = 377.0
+text = "Да просто не нужны..."
+script = ExtResource("3_afqbo")
