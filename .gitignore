@@ -1,0 +1,11 @@
+.godot/
+*.import
+*.tmp
+export_presets.cfg
+
+
+index.html
+index.zip
+index.pck
+index.wasm
+KladovkaTorgUmestenWeb.*

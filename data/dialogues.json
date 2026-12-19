@@ -1,0 +1,82 @@
+{
+	"sneakers": [
+		{"question": "Откуда у вас эти кроссовки?", "answers": [
+			{"text": "Купил три года назад, бегал в них по утрам, бережно храню", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Видно, что берегли. Это приятно."},
+			{"text": "Да так, нашёл где-то", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Нашёл? Что-то тут нечисто."},
+			{"text": "Ношу иногда", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Ясно. Ну ладно."}]},
+		{"question": "В каком они состоянии?", "answers": [
+			{"text": "Левая подошва чуть стёрта, остальное хорошо", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Честно сказали про подошву, спасибо."},
+			{"text": "Как новые, ни одной царапины", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Да ладно, вот же потёртость!"},
+			{"text": "Нормальные", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Нормальные так нормальные."}]}
+	],
+	"jam": [
+		{"question": "Варенье домашнее?", "answers": [
+			{"text": "Да, бабушка варила из малины с дачи прошлым летом", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Домашнее — самое вкусное!"},
+			{"text": "Ему лет двадцать, это раритет", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Двадцать лет?! Это же опасно!"},
+			{"text": "Ну, варенье как варенье", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Понятно."}]},
+		{"question": "Сколько оно может храниться?", "answers": [
+			{"text": "Крышка закатана, лучше съесть до следующего лета", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Разумно. Так и сделаю."},
+			{"text": "Вечно, оно не портится никогда", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Не бывает такого, не обманывайте."},
+			{"text": "Откроете — попробуете", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Резонно."}]}
+	],
+	"pen": [
+		{"question": "Что за гравировка на ручке?", "answers": [
+			{"text": "Инициалы и год: подарок на выпускной 2016", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Какая тёплая история!"},
+			{"text": "Это ручка президента, ей подписывали договоры", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Президента? Серьёзно?"},
+			{"text": "Просто надпись", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Ну, надпись и надпись."}]},
+		{"question": "Хорошо ли она пишет?", "answers": [
+			{"text": "Перьевая, пишет мягко, заправляется синими чернилами", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Люблю мягкое перо."},
+			{"text": "Пишет под водой и даже в космосе", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Это же перьевая, какой космос!"},
+			{"text": "Пишет", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Лаконично."}]}
+	],
+	"vase": [
+		{"question": "Откуда у вас эта ваза?", "answers": [
+			{"text": "Привёз в 1999 из командировки, роспись ручная", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Вот это провенанс!"},
+			{"text": "Это династия Мин, ей миллионы лет", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Мин и миллионы лет? Это шутка?"},
+			{"text": "Давно стояла дома", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Понятно."}]},
+		{"question": "Есть ли дефекты?", "answers": [
+			{"text": "Трещинка у основания, её заклеил реставратор", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Спасибо, что не скрыли."},
+			{"text": "Никаких, она идеальна", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "А это что за линия?"},
+			{"text": "Мелочи есть", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Мелочи — это нормально."}]}
+	],
+	"sega": [
+		{"question": "Приставка рабочая?", "answers": [
+			{"text": "Да, два джойстика и картридж с Sonic в комплекте", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Sonic! Детство вернулось."},
+			{"text": "Работает в 4K и подключается к интернету", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Это же 16-бит, откуда там 4K!"},
+			{"text": "Вроде включается", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Вроде — это тревожно, но ладно."}]},
+		{"question": "Откуда она у вас?", "answers": [
+			{"text": "Купил в 2006 на радиорынке, играли всем двором", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Классика двора!"},
+			{"text": "Это прототип, таких всего три в мире", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Прототип? Не смешите."},
+			{"text": "Давно лежит", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Угу."}]}
+	],
+	"hearing_aid": [
+		{"question": "Почему вы его продаёте?", "answers": [
+			{"text": "Деду купили новую модель, этот рабочий и обработан", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Понятно и по-человечески."},
+			{"text": "Он лечит глухоту навсегда", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Так не бывает, это опасно говорить!"},
+			{"text": "Не нужен больше", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Ну, ладно."}]},
+		{"question": "Что с батарейкой?", "answers": [
+			{"text": "Батарейка свежая, проверял вчера", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Удобно, ничего не докупать."},
+			{"text": "Батарейка вечная, не нужна замена", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Вечных батареек не бывает."},
+			{"text": "Её потом придётся поменять", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Принято."}]}
+	],
+	"record": [
+		{"question": "Какое это издание?", "answers": [
+			{"text": "Переиздание 1996 года, конверт слегка потёрт по углам", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Честная подача, мне нравится."},
+			{"text": "Первое издание 1982 года с автографом на конверте", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Никакого автографа тут нет!"},
+			{"text": "Пластинка группы «Кино»", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Это я и сам вижу."}]},
+		{"question": "Не заедет ли игла?", "answers": [
+			{"text": "На второй стороне лёгкий шум, первая чистая", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Хорошо, знаю, чего ждать."},
+			{"text": "Звучит лучше любой цифры, шума нет вообще", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Я слышу шум, вы врёте."},
+			{"text": "Играет", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Лаконично."}]}
+	],
+	"clock": [
+		{"question": "Часы точные?", "answers": [
+			{"text": "Отстают минуты на две в сутки, придётся подводить", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Честно. Подведу."},
+			{"text": "Швейцарская точность, секунда в год", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Они же отстают, я проверял!"},
+			{"text": "Ходят", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Угу."}]},
+		{"question": "Откуда часы?", "answers": [
+			{"text": "Купил у соседа в 2011, висели у него на кухне", "type": "correct", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 10}, "price_mod": 1.2, "reply": "Кухонные часы — самые душевные."},
+			{"text": "Достались от космонавта, летали на орбиту", "type": "wrong", "stat_delta": {"stamina": 0, "sanity": -20, "reputation": -5}, "price_mod": 0.5, "reply": "Ага, конечно. Космонавт."},
+			{"text": "Висели дома", "type": "neutral", "stat_delta": {"stamina": 0, "sanity": 0, "reputation": 0}, "price_mod": 1.0, "reply": "Ясно."}]}
+	]
+}
